@@ -1,0 +1,253 @@
+{
+  "kingdom": [
+    {
+      "id": "1",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Solo Cuarto",
+      "price": "25.00",
+      "description": "2 Presas de pollo(ala, pecho, pierna, entrepierna),1 salsa,1 vaso de llajua"
+    },
+    {
+      "id": "2",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Cuarto Pollo",
+      "price": "33.00",
+      "description": "2 presas de pollo(ala, pecho o pierna - entrepierna), 1 porcion (papa o arroz o arroz con frijol), 1 salsa,1 vaso de llajua"
+    },
+    {
+      "id": "3",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Solo Medio",
+      "price": "48.00",
+      "description": "4 Presas de pollo(ala, pecho, pierna, entrepierna o 2 piernas, 2 entrepiernas), 2 salsas,1 vaso de llajua"
+    },
+    {
+      "id": "4",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Medio Pollo",
+      "price": "56.00",
+      "description": "4 Presas de pollo(ala, pecho, pierna, entrepierna o 2 piernas, 2 entrepiernas), 1 porcion (papa o arroz o arroz con frijol), 2 salsa,1 vaso de llajua"
+    },
+    {
+      "id": "5",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Combo Queen",
+      "price": "39.00",
+      "description": "2 Presas de pollo(ala - pecho o pierna - entrepierna),1 porcion (papas o arroz o arroz con frijol), 1 vaso de refresco, 1 salsa,1 vaso de llajua"
+    },
+    {
+      "id": "6",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Combo King",
+      "price": "62.00",
+      "description": "4 Presas de pollo, 1 Porcion (papa o arroz o arroz con frijol), 1 Vaso de refresco, 2 salsas,1 vaso de llajua"
+    }
+  ],
+  "Chester": [
+    {
+      "id": "1",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Combo 1",
+      "price": "32.00",
+      "description": "1 Presa + guarnición + 1 refresco + Porcion de papa 210g + Porcion de platano 40g"
+    },
+    {
+      "id": "2",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Combo 2",
+      "price": "45.00",
+      "description": "2 Presas + 1 porción de papa + 1 porción de plátano + 1 refresco"
+    },
+    {
+      "id": "3",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Combo 3",
+      "price": "60.00",
+      "description": "3 presas(pierna, muslo, ala) + Porcion de papa + Porcion de platano + Refresco 500 ml"
+    },
+    {
+      "id": "4",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Combo Economico Basico",
+      "price": "26.00",
+      "description": "1 presa + 1 porcion de papa mediana + 1 porcion de platano + 1 gaseosa de 300 ml"
+    },
+    {
+      "id": "5",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Combo Economico Tradicional",
+      "price": "28.00",
+      "description": "1 presa + 1 bebida 500ml +1 porcion papa mediana + 1 porcion platano + 1 bebida 500 ml"
+    },
+    {
+      "id": "6",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Combo Economico Plus",
+      "price": "31.00",
+      "description": "1 presa + 1 porcion de papa mediana + 1 porcion de platano + 1 gaseosa de 300 ml + 1 porcion de arroz"
+    },
+    {
+      "id": "7",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Menu 1",
+      "price": "26.00",
+      "description": "1 presa (pierna, muslo, ala) + Porción de papa 210g + Porción de plátano 40 g"
+    },
+    {
+      "id": "8",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Menu 2",
+      "price": "39.00",
+      "description": "2 presas(pierna, muslo, ala) + Porción de papa 210g + Porción de plátano 40 g"
+    },
+    {
+      "id": "9",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Menu 3",
+      "price": "52.00",
+      "description": "3 presas(pierna, muslo, ala) + Porción de papa 210g + Porción de plátano 40 g"
+    }
+  ],
+  "RFC": [
+    {
+      "id": "1",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "1 PRESA",
+      "price": "22.00",
+      "description": "1 Presa jugosa (pierna o muslo)+ 1 Porción de arroz o papas fritas+1 Salsa Golf."
+    },
+    {
+      "id": "2",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "ECO DOBLE",
+      "price": "25.00",
+      "description": "2 presas (pierna + muslo) , 1 arroz o papa (a eleccion) y 1 salsa golf"
+    },
+    {
+      "id": "3",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "PREMIUM DOBLE",
+      "price": "34.00",
+      "description": "Elige tus presas favoritas 🍚 + Arroz especial🥔 + Papa crocante🍌 + Platanito dulce🥣 + Salsa golf🔥"
+    },
+    {
+      "id": "4",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "PROMO - DOBLE PREMIUM",
+      "price": "34.00",
+      "description": "2 presas de pollo(a eleccion)+🥔 1 porción de papa+🍚 1 porción de arroz+🍌 1 platanito+🥣 1 salsa golf"
+    }
+  ],
+  "Nativos": [
+    {
+      "id": "1",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Nativa clásica",
+      "price": "20.00",
+      "description": "Milanesa de res con papa y ensalada criolla (tomate y cebolla)"
+    },
+    {
+      "id": "2",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Nativa doble",
+      "price": "26.00",
+      "description": "Dos capas de milanesa de res, papa sellada y ensalada criolla (tomate y cebolla)."
+    },
+    {
+      "id": "3",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Nativa brutal",
+      "price": "32.00",
+      "description": "Tres capas de milanesa de res y ensalada criolla (tomate y cebolla)"
+    },
+    {
+      "id": "4",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Cacique con tocino",
+      "price": "23.00",
+      "description": "Trozos de res marinados y salteados en ingredientes, especiales, acompañados de tocino y huevo frito."
+    },
+    {
+      "id": "5",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Cacique con plátano",
+      "price": "22.00",
+      "description": "Trozos de res marinados y salteados en ingredientes especiales, acompañados de cebolla caramelizada, huevo y plátano frito."
+    },
+    {
+      "id": "6",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Nativa clásica",
+      "price": "20.00",
+      "description": "Milanesa de res con papa y ensalada criolla (tomate y cebolla)"
+    }
+  ],
+  "Palettas": [
+    {
+      "id": "1",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Oso",
+      "price": "10.00"
+    },
+    {
+      "id": "2",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Limon",
+      "price": "10.00"
+    },
+    {
+      "id": "3",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Mora",
+      "price": "10.00"
+    },
+    {
+      "id": "4",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Bombom",
+      "price": "10.00"
+    },
+    {
+      "id": "5",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Unicornio",
+      "price": "10.00"
+    },
+    {
+      "id": "6",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Nuez",
+      "price": "10.00"
+    },
+    {
+      "id": "7",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Frutilla",
+      "price": "10.00"
+    },
+    {
+      "id": "8",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Maracuya",
+      "price": "10.00"
+    },
+    {
+      "id": "9",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Mango",
+      "price": "10.00"
+    },
+    {
+      "id": "10",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Oreo",
+      "price": "10.00"
+    },
+    {
+      "id": "11",
+      "image": "6dea319a-8cc3-4372-b5d3-c9bc5f2e7750",
+      "food": "Chocolate amargo",
+      "price": "10.00"
+    }
+  ]
+}
